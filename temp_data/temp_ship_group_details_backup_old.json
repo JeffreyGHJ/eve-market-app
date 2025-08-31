@@ -1,0 +1,854 @@
+{
+  "fetched_at": "2025-08-21T00:12:13.407Z",
+  "category": "Ship",
+  "category_id": 6,
+  "total_groups_attempted": 47,
+  "successful_fetches": 32,
+  "errors_count": 15,
+  "group_details": [
+    {
+      "_id": 27,
+      "name": "Implants",
+      "description": "Implants improve a pilot's performance in various areas. They cannot be removed once inserted",
+      "market_group_id": 27,
+      "parent_group_id": 24,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/27",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 358,
+      "name": "Mining Drones",
+      "description": "Blueprints of mining drone designs.",
+      "market_group_id": 358,
+      "parent_group_id": 357,
+      "types": [
+        1218,
+        43911,
+        10247
+      ],
+      "types_count": 3,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/358",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 380,
+      "name": "Micro",
+      "description": "The smallest smartbombs available, for when powergrid and CPU are scarce.",
+      "market_group_id": 380,
+      "parent_group_id": 141,
+      "types": [
+        3907,
+        14212,
+        3909,
+        15943,
+        3913,
+        14218,
+        3915,
+        15951,
+        14224,
+        9750,
+        15959,
+        21532,
+        9702,
+        9706,
+        3901,
+        14196,
+        14198,
+        15927,
+        3897,
+        3899,
+        15933,
+        9790,
+        3903
+      ],
+      "types_count": 23,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/380",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 381,
+      "name": "Large",
+      "description": "Battleship-sized smartbombs.",
+      "market_group_id": 381,
+      "parent_group_id": 141,
+      "types": [
+        14208,
+        28545,
+        3977,
+        3979,
+        3981,
+        3983,
+        84496,
+        3987,
+        3989,
+        84495,
+        3993,
+        3995,
+        21538,
+        9772,
+        15152,
+        15154,
+        15156,
+        15158,
+        14788,
+        15931,
+        23868,
+        14784,
+        14786,
+        15939,
+        9668,
+        14790,
+        14792,
+        14794,
+        15947,
+        14796,
+        9678,
+        9808,
+        14546,
+        15955,
+        14548,
+        14798,
+        14550,
+        15963,
+        14544,
+        14692,
+        14694,
+        14696,
+        14698,
+        14188,
+        14190,
+        14204,
+        14206
+      ],
+      "types_count": 47,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/381",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 419,
+      "name": "Covert Ops",
+      "description": "Blueprints of covert ops-class vessels.",
+      "market_group_id": 419,
+      "parent_group_id": 204,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/419",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 420,
+      "name": "Covert Ops",
+      "description": "Frigates designed for clandestine operations.",
+      "market_group_id": 420,
+      "parent_group_id": 1364,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/420",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 463,
+      "name": "Minmatar",
+      "description": "Blueprints of Minmatar assault frigate designs.",
+      "market_group_id": 463,
+      "parent_group_id": 458,
+      "types": [
+        11401,
+        11372
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/463",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 485,
+      "name": "Shield Hardening Arrays",
+      "description": "Anchorable structures for the boosting of a control tower's shield resistances.",
+      "market_group_id": 485,
+      "parent_group_id": 1285,
+      "types": [
+        17184,
+        17185,
+        17186,
+        17187
+      ],
+      "types_count": 4,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/485",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 540,
+      "name": "Armor Resistance Coatings",
+      "description": "Armor Resistance Coatings",
+      "market_group_id": 540,
+      "parent_group_id": 14,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/540",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 541,
+      "name": "Energized Armor Resistance Membranes",
+      "description": "Energized Armor Resistance Membranes",
+      "market_group_id": 541,
+      "parent_group_id": 14,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/541",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 659,
+      "name": "Reactor Control Units",
+      "description": "Run power core optimization subroutines for maximum efficiency.",
+      "market_group_id": 659,
+      "parent_group_id": 655,
+      "types": [
+        15300,
+        15302,
+        8263,
+        15112,
+        1353,
+        15114,
+        1355,
+        15116,
+        15118,
+        15120,
+        15122,
+        15124,
+        15126,
+        23898,
+        28776,
+        1351,
+        17522,
+        14128,
+        15304,
+        14130,
+        14132,
+        15306
+      ],
+      "types_count": 22,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/659",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 830,
+      "name": "Caldari",
+      "description": "Caldari recon ship designs.",
+      "market_group_id": 830,
+      "parent_group_id": 824,
+      "types": [
+        11957,
+        11959
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/830",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 831,
+      "name": "Gallente",
+      "description": "Gallente command ship designs.",
+      "market_group_id": 831,
+      "parent_group_id": 822,
+      "types": [
+        22442,
+        22466
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/831",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 832,
+      "name": "Gallente",
+      "description": "Gallente interdictor designs.",
+      "market_group_id": 832,
+      "parent_group_id": 823,
+      "types": [
+        22460
+      ],
+      "types_count": 1,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/832",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 833,
+      "name": "Gallente",
+      "description": "Gallente recon ship designs.",
+      "market_group_id": 833,
+      "parent_group_id": 824,
+      "types": [
+        11969,
+        11971
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/833",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 834,
+      "name": "Minmatar",
+      "description": "Minmatar command ship designs.",
+      "market_group_id": 834,
+      "parent_group_id": 822,
+      "types": [
+        22444,
+        22468
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/834",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 883,
+      "name": "Exhumers",
+      "description": "Blueprints of Exhumers.",
+      "market_group_id": 883,
+      "parent_group_id": 204,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/883",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 893,
+      "name": "Caldari",
+      "description": "Blueprints of Caldari interdictor designs.",
+      "market_group_id": 893,
+      "parent_group_id": 880,
+      "types": [
+        22465
+      ],
+      "types_count": 1,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/893",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 894,
+      "name": "Gallente",
+      "description": "Blueprints of Gallente interdictor designs.",
+      "market_group_id": 894,
+      "parent_group_id": 880,
+      "types": [
+        22461
+      ],
+      "types_count": 1,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/894",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 898,
+      "name": "Gallente",
+      "description": "Blueprints of Gallente command ship designs.",
+      "market_group_id": 898,
+      "parent_group_id": 881,
+      "types": [
+        22443,
+        22467
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/898",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 900,
+      "name": "Amarr",
+      "description": "Blueprints of Amarr recon ship designs.",
+      "market_group_id": 900,
+      "parent_group_id": 882,
+      "types": [
+        11966,
+        20126
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/900",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 902,
+      "name": "Gallente",
+      "description": "Blueprints of Gallente recon ship designs.",
+      "market_group_id": 902,
+      "parent_group_id": 882,
+      "types": [
+        11970,
+        11972
+      ],
+      "types_count": 2,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/902",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 963,
+      "name": "Hybrid Weapon Rigs",
+      "description": "Permanent modification of a ship's hybrid weapon facilities.",
+      "market_group_id": 963,
+      "parent_group_id": 1111,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/963",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1022,
+      "name": "Improvement Platforms",
+      "description": "",
+      "market_group_id": 1022,
+      "parent_group_id": 1021,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1022",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1201,
+      "name": "Interdiction Probes",
+      "description": "Interdiction probe designs.",
+      "market_group_id": 1201,
+      "parent_group_id": 120,
+      "types": [
+        56748,
+        41402,
+        34260,
+        22778
+      ],
+      "types_count": 4,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1201",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1202,
+      "name": "Large Armor Rigs",
+      "description": "Blueprints of Large Armor Rigs.",
+      "market_group_id": 1202,
+      "parent_group_id": 944,
+      "types": [
+        25889,
+        25891,
+        25893,
+        25895,
+        25897,
+        25899,
+        25901,
+        33899,
+        25737
+      ],
+      "types_count": 9,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1202",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1283,
+      "name": "Industrial Upgrades",
+      "description": "Industrial upgrades to sovereignty structures.",
+      "market_group_id": 1283,
+      "parent_group_id": 1276,
+      "types": [
+        2053,
+        2054,
+        2055,
+        2056,
+        2057,
+        87702,
+        82584,
+        82579,
+        82580,
+        82581,
+        82582,
+        82583,
+        87704,
+        82585,
+        82586,
+        82587,
+        82588,
+        82589,
+        82590,
+        82591,
+        82592,
+        87707,
+        87705,
+        87708,
+        87709,
+        87706,
+        2040,
+        2041,
+        2042,
+        2043,
+        2044
+      ],
+      "types_count": 31,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1283",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1527,
+      "name": "Heavy Missiles",
+      "description": "Heavy Missiles",
+      "market_group_id": 1527,
+      "parent_group_id": 314,
+      "types": [
+        808,
+        809,
+        810,
+        807
+      ],
+      "types_count": 4,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1527",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1534,
+      "name": "Weapon Batteries",
+      "description": "Weapon Batteries",
+      "market_group_id": 1534,
+      "parent_group_id": 1841,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1534",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1538,
+      "name": "Remote Hull Repairers",
+      "description": "Blueprints for Remote Hull Repairers",
+      "market_group_id": 1538,
+      "parent_group_id": 214,
+      "types": [
+        27905,
+        27931,
+        27933,
+        27935
+      ],
+      "types_count": 4,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1538",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 1972,
+      "name": "Freighters",
+      "description": "",
+      "market_group_id": 1972,
+      "parent_group_id": 1968,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/1972",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    },
+    {
+      "_id": 2001,
+      "name": "Standard Frigates",
+      "description": "",
+      "market_group_id": 2001,
+      "parent_group_id": 1998,
+      "types": [],
+      "types_count": 0,
+      "category_id": 6,
+      "fetched_at": "2025-08-21T00:12:13.407Z",
+      "source": "esi.evetech.net/markets/groups/2001",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en"
+      }
+    }
+  ],
+  "errors": [
+    {
+      "group_id": 25,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 26,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 28,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 29,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 30,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 31,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 237,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 324,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 513,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 543,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 547,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 906,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 941,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 1305,
+      "status": 404,
+      "error": "Not Found"
+    },
+    {
+      "group_id": 4594,
+      "status": 404,
+      "error": "Not Found"
+    }
+  ]
+}

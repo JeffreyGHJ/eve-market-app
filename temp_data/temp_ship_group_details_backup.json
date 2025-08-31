@@ -1,0 +1,1641 @@
+{
+  "fetched_at": "2025-08-21T00:35:55.269Z",
+  "category": "Ship",
+  "category_id": 6,
+  "total_groups_attempted": 47,
+  "successful_fetches": 47,
+  "errors_count": 0,
+  "group_details": [
+    {
+      "_id": 25,
+      "name": "Frigate",
+      "group_id": 25,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        582,
+        583,
+        584,
+        585,
+        586,
+        587,
+        589,
+        590,
+        591,
+        592,
+        593,
+        594,
+        595,
+        597,
+        598,
+        599,
+        600,
+        602,
+        603,
+        605,
+        607,
+        608,
+        609,
+        613,
+        614,
+        616,
+        618,
+        619,
+        1896,
+        1898,
+        1900,
+        1902,
+        2161,
+        3532,
+        3751,
+        3753,
+        3766,
+        3768,
+        11019,
+        11940,
+        11942,
+        17360,
+        17619,
+        17703,
+        17705,
+        17707,
+        17812,
+        17841,
+        17924,
+        17926,
+        17928,
+        17930,
+        17932,
+        29248,
+        32880,
+        32983,
+        32985,
+        32987,
+        32989,
+        33190,
+        33468,
+        33655,
+        33657,
+        33659,
+        33661,
+        33663,
+        33665,
+        33667,
+        33669,
+        33677,
+        33816,
+        34443,
+        37453,
+        37454,
+        37455,
+        37456,
+        47269,
+        54731,
+        58745,
+        72903,
+        72904,
+        72907,
+        72913,
+        77114
+      ],
+      "types_count": 84,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/25",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "4"
+      }
+    },
+    {
+      "_id": 26,
+      "name": "Cruiser",
+      "group_id": 26,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        620,
+        621,
+        622,
+        623,
+        624,
+        625,
+        626,
+        627,
+        628,
+        629,
+        630,
+        631,
+        632,
+        633,
+        634,
+        635,
+        1904,
+        2006,
+        11011,
+        17634,
+        17709,
+        17713,
+        17715,
+        17718,
+        17720,
+        17722,
+        17843,
+        17922,
+        25560,
+        29336,
+        29337,
+        29340,
+        29344,
+        33470,
+        33553,
+        33639,
+        33641,
+        33643,
+        33645,
+        33647,
+        33649,
+        33651,
+        33653,
+        33818,
+        34445,
+        34475,
+        34590,
+        47270,
+        49712,
+        52267,
+        54732
+      ],
+      "types_count": 51,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/26",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "3"
+      }
+    },
+    {
+      "_id": 27,
+      "name": "Battleship",
+      "group_id": 27,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        638,
+        639,
+        640,
+        641,
+        642,
+        643,
+        644,
+        645,
+        1912,
+        1914,
+        1916,
+        1918,
+        4005,
+        11936,
+        11938,
+        13202,
+        17636,
+        17726,
+        17728,
+        17732,
+        17736,
+        17738,
+        17740,
+        17918,
+        17920,
+        24688,
+        24690,
+        24692,
+        24694,
+        26840,
+        26842,
+        32305,
+        32307,
+        32309,
+        32311,
+        33472,
+        33623,
+        33625,
+        33627,
+        33629,
+        33631,
+        33633,
+        33635,
+        33637,
+        33820,
+        34118,
+        34151,
+        34213,
+        34215,
+        34217,
+        34225,
+        34227,
+        34229,
+        34237,
+        34239,
+        34247,
+        34249,
+        34251,
+        34441,
+        34457,
+        34459,
+        34461,
+        34463,
+        34465,
+        34467,
+        34469,
+        34471,
+        47271,
+        47466,
+        54733
+      ],
+      "types_count": 70,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/27",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "3"
+      }
+    },
+    {
+      "_id": 28,
+      "name": "Hauler",
+      "group_id": 28,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        648,
+        649,
+        650,
+        651,
+        652,
+        653,
+        654,
+        655,
+        656,
+        657,
+        1944,
+        2863,
+        2998,
+        4363,
+        4388,
+        19744,
+        32811,
+        33689,
+        33691,
+        33693,
+        33695,
+        81008
+      ],
+      "types_count": 22,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/28",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "2"
+      }
+    },
+    {
+      "_id": 29,
+      "name": "Capsule",
+      "group_id": 29,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        670,
+        33328
+      ],
+      "types_count": 2,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/29",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "1"
+      }
+    },
+    {
+      "_id": 30,
+      "name": "Titan",
+      "group_id": 30,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        671,
+        3764,
+        11567,
+        23773,
+        42126,
+        42241,
+        45649,
+        78576
+      ],
+      "types_count": 8,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/30",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "60"
+      }
+    },
+    {
+      "_id": 31,
+      "name": "Shuttle",
+      "group_id": 31,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        672,
+        11129,
+        11132,
+        11134,
+        21097,
+        21628,
+        27299,
+        27301,
+        27303,
+        27305,
+        29266,
+        29328,
+        29330,
+        29332,
+        29334,
+        30842,
+        33513,
+        34496,
+        64034
+      ],
+      "types_count": 19,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/31",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "59"
+      }
+    },
+    {
+      "_id": 237,
+      "name": "Corvette",
+      "group_id": 237,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        588,
+        596,
+        601,
+        606,
+        615,
+        617,
+        1233,
+        9854,
+        9858,
+        9860,
+        9862,
+        33079,
+        33081,
+        33083
+      ],
+      "types_count": 14,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/237",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "58"
+      }
+    },
+    {
+      "_id": 324,
+      "name": "Assault Frigate",
+      "group_id": 324,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        2834,
+        3516,
+        11365,
+        11371,
+        11373,
+        11375,
+        11379,
+        11381,
+        11383,
+        11389,
+        11393,
+        11400,
+        12036,
+        12042,
+        12044,
+        32207,
+        32788,
+        52250,
+        74141,
+        78414
+      ],
+      "types_count": 20,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/324",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "58"
+      }
+    },
+    {
+      "_id": 358,
+      "name": "Heavy Assault Cruiser",
+      "group_id": 358,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        2836,
+        3518,
+        11993,
+        11999,
+        12003,
+        12005,
+        12011,
+        12015,
+        12019,
+        12023,
+        32209,
+        34477,
+        34479,
+        52252,
+        74316,
+        77726
+      ],
+      "types_count": 16,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/358",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "57"
+      }
+    },
+    {
+      "_id": 380,
+      "name": "Deep Space Transport",
+      "group_id": 380,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        12731,
+        12745,
+        12747,
+        12753,
+        81047
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/380",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "55"
+      }
+    },
+    {
+      "_id": 381,
+      "name": "Elite Battleship",
+      "group_id": 381,
+      "category_id": 6,
+      "published": false,
+      "types": [],
+      "types_count": 0,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/381",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "55"
+      }
+    },
+    {
+      "_id": 419,
+      "name": "Combat Battlecruiser",
+      "group_id": 419,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        3756,
+        16227,
+        16229,
+        16231,
+        16233,
+        24696,
+        24698,
+        24700,
+        24702,
+        33151,
+        33153,
+        33155,
+        33157,
+        33869,
+        33871,
+        33873,
+        33875,
+        34473,
+        49711,
+        72811,
+        72812,
+        72869,
+        72872,
+        78366,
+        78369,
+        85086
+      ],
+      "types_count": 26,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/419",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "54"
+      }
+    },
+    {
+      "_id": 420,
+      "name": "Destroyer",
+      "group_id": 420,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        16236,
+        16238,
+        16240,
+        16242,
+        32840,
+        32842,
+        32844,
+        32846,
+        32848,
+        32872,
+        32874,
+        32876,
+        32878,
+        33099,
+        33877,
+        33879,
+        33881,
+        33883,
+        42685,
+        49710,
+        73789,
+        73794,
+        73795,
+        73796,
+        78333,
+        78367,
+        85087
+      ],
+      "types_count": 27,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/420",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "54"
+      }
+    },
+    {
+      "_id": 463,
+      "name": "Mining Barge",
+      "group_id": 463,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        17476,
+        17478,
+        17480
+      ],
+      "types_count": 3,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/463",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "53"
+      }
+    },
+    {
+      "_id": 485,
+      "name": "Dreadnought",
+      "group_id": 485,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        19720,
+        19722,
+        19724,
+        19726,
+        34339,
+        34341,
+        34343,
+        34345,
+        42124,
+        42243,
+        45647,
+        52907,
+        73787,
+        73790,
+        73792,
+        73793,
+        87381
+      ],
+      "types_count": 17,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/485",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "51"
+      }
+    },
+    {
+      "_id": 513,
+      "name": "Freighter",
+      "group_id": 513,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        20183,
+        20185,
+        20187,
+        20189,
+        34328,
+        81040
+      ],
+      "types_count": 6,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/513",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "51"
+      }
+    },
+    {
+      "_id": 540,
+      "name": "Command Ship",
+      "group_id": 540,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        22442,
+        22444,
+        22446,
+        22448,
+        22466,
+        22468,
+        22470,
+        22474
+      ],
+      "types_count": 8,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/540",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "50"
+      }
+    },
+    {
+      "_id": 541,
+      "name": "Interdictor",
+      "group_id": 541,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        22452,
+        22456,
+        22460,
+        22464
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/541",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "49"
+      }
+    },
+    {
+      "_id": 543,
+      "name": "Exhumer",
+      "group_id": 543,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        22544,
+        22546,
+        22548,
+        33683
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/543",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "49"
+      }
+    },
+    {
+      "_id": 547,
+      "name": "Carrier",
+      "group_id": 547,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        23757,
+        23911,
+        23915,
+        24483,
+        42132
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/547",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "47"
+      }
+    },
+    {
+      "_id": 659,
+      "name": "Supercarrier",
+      "group_id": 659,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        3514,
+        3628,
+        22852,
+        23913,
+        23917,
+        23919,
+        42125
+      ],
+      "types_count": 7,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/659",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "46"
+      }
+    },
+    {
+      "_id": 830,
+      "name": "Covert Ops",
+      "group_id": 830,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11172,
+        11182,
+        11188,
+        11192,
+        33397,
+        42246,
+        44993,
+        48636,
+        85062
+      ],
+      "types_count": 9,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/830",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "46"
+      }
+    },
+    {
+      "_id": 831,
+      "name": "Interceptor",
+      "group_id": 831,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11176,
+        11178,
+        11184,
+        11186,
+        11196,
+        11198,
+        11200,
+        11202,
+        33673,
+        35779
+      ],
+      "types_count": 10,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/831",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "45"
+      }
+    },
+    {
+      "_id": 832,
+      "name": "Logistics",
+      "group_id": 832,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11978,
+        11985,
+        11987,
+        11989,
+        32790,
+        42245,
+        49713
+      ],
+      "types_count": 7,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/832",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "44"
+      }
+    },
+    {
+      "_id": 833,
+      "name": "Force Recon Ship",
+      "group_id": 833,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11957,
+        11963,
+        11965,
+        11969,
+        33395,
+        33675,
+        44995,
+        45531,
+        48635,
+        85229
+      ],
+      "types_count": 10,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/833",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "43"
+      }
+    },
+    {
+      "_id": 834,
+      "name": "Stealth Bomber",
+      "group_id": 834,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11377,
+        12032,
+        12034,
+        12038,
+        45530
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/834",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "42"
+      }
+    },
+    {
+      "_id": 883,
+      "name": "Capital Industrial Ship",
+      "group_id": 883,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        28352,
+        33687
+      ],
+      "types_count": 2,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/883",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "42"
+      }
+    },
+    {
+      "_id": 893,
+      "name": "Electronic Attack Ship",
+      "group_id": 893,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11174,
+        11190,
+        11194,
+        11387,
+        60765
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/893",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "41"
+      }
+    },
+    {
+      "_id": 894,
+      "name": "Heavy Interdiction Cruiser",
+      "group_id": 894,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11995,
+        12013,
+        12017,
+        12021,
+        35781,
+        60764
+      ],
+      "types_count": 6,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/894",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "40"
+      }
+    },
+    {
+      "_id": 898,
+      "name": "Black Ops",
+      "group_id": 898,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        22428,
+        22430,
+        22436,
+        22440,
+        44996,
+        85236
+      ],
+      "types_count": 6,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/898",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "39"
+      }
+    },
+    {
+      "_id": 900,
+      "name": "Marauder",
+      "group_id": 900,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        28659,
+        28661,
+        28665,
+        28710,
+        34219,
+        34221,
+        34223,
+        34231,
+        34233,
+        34235,
+        34241,
+        34243,
+        34245,
+        34253,
+        34255,
+        34257,
+        47727,
+        47728,
+        88001
+      ],
+      "types_count": 19,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/900",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "38"
+      }
+    },
+    {
+      "_id": 902,
+      "name": "Jump Freighter",
+      "group_id": 902,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        28844,
+        28846,
+        28848,
+        28850
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/902",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "37"
+      }
+    },
+    {
+      "_id": 906,
+      "name": "Combat Recon Ship",
+      "group_id": 906,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        11959,
+        11961,
+        11971,
+        20125
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/906",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "37"
+      }
+    },
+    {
+      "_id": 941,
+      "name": "Industrial Command Ship",
+      "group_id": 941,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        28606,
+        33685,
+        42244
+      ],
+      "types_count": 3,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/941",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "36"
+      }
+    },
+    {
+      "_id": 963,
+      "name": "Strategic Cruiser",
+      "group_id": 963,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        29984,
+        29986,
+        29988,
+        29990
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/963",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "34"
+      }
+    },
+    {
+      "_id": 1022,
+      "name": "Prototype Exploration Ship",
+      "group_id": 1022,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        2078
+      ],
+      "types_count": 1,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1022",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "34"
+      }
+    },
+    {
+      "_id": 1201,
+      "name": "Attack Battlecruiser",
+      "group_id": 1201,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        4302,
+        4306,
+        4308,
+        4310
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1201",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "33"
+      }
+    },
+    {
+      "_id": 1202,
+      "name": "Blockade Runner",
+      "group_id": 1202,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        12729,
+        12733,
+        12735,
+        12743,
+        81046
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1202",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "33"
+      }
+    },
+    {
+      "_id": 1283,
+      "name": "Expedition Frigate",
+      "group_id": 1283,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        33697,
+        37135
+      ],
+      "types_count": 2,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1283",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "32"
+      }
+    },
+    {
+      "_id": 1305,
+      "name": "Tactical Destroyer",
+      "group_id": 1305,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        34317,
+        34562,
+        34828,
+        35683
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1305",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "30"
+      }
+    },
+    {
+      "_id": 1527,
+      "name": "Logistics Frigate",
+      "group_id": 1527,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        37457,
+        37458,
+        37459,
+        37460
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1527",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "30"
+      }
+    },
+    {
+      "_id": 1534,
+      "name": "Command Destroyer",
+      "group_id": 1534,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        37480,
+        37481,
+        37482,
+        37483,
+        52254
+      ],
+      "types_count": 5,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1534",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "29"
+      }
+    },
+    {
+      "_id": 1538,
+      "name": "Force Auxiliary",
+      "group_id": 1538,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        37604,
+        37605,
+        37606,
+        37607,
+        42133,
+        42242,
+        45645
+      ],
+      "types_count": 7,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1538",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "28"
+      }
+    },
+    {
+      "_id": 1972,
+      "name": "Flag Cruiser",
+      "group_id": 1972,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        45534
+      ],
+      "types_count": 1,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/1972",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "28"
+      }
+    },
+    {
+      "_id": 2001,
+      "name": "Citizen Ships",
+      "group_id": 2001,
+      "category_id": 6,
+      "published": false,
+      "types": [
+        48648
+      ],
+      "types_count": 1,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/2001",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "26"
+      }
+    },
+    {
+      "_id": 4594,
+      "name": "Lancer Dreadnought",
+      "group_id": 4594,
+      "category_id": 6,
+      "published": true,
+      "types": [
+        77281,
+        77283,
+        77284,
+        77288
+      ],
+      "types_count": 4,
+      "fetched_at": "2025-08-21T00:35:55.269Z",
+      "source": "esi.evetech.net/universe/groups/4594",
+      "cache_info": {
+        "etag": "W/\"92bd26d7ab4cd927e416328bfd3c97faa0ade814da490a73f21a6f70\"",
+        "last_modified": "Wed, 20 Aug 2025 11:17:23 GMT",
+        "cache_control": "public",
+        "content_language": "en",
+        "expires": "Thu, 21 Aug 2025 11:05:00 GMT"
+      },
+      "esi_headers": {
+        "error_limit_remain": "100",
+        "error_limit_reset": "25"
+      }
+    }
+  ],
+  "errors": []
+}
